@@ -1,59 +1,49 @@
-```html
 <!DOCTYPE html>
-<html lang="id" data-theme="glossy-black">
+<html lang="id">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>NABL PARFUM — KATALOG 50ml</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <title>NABL PARFUM — 50ml</title>
+  <link rel="preconnect" href="[https://fonts.googleapis.com](https://fonts.googleapis.com)" />
+  <link rel="preconnect" href="[https://fonts.gstatic.com](https://fonts.gstatic.com)" crossorigin />
+  <link href="[https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap](https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap)" rel="stylesheet" />
   <style>
-    /* Glossy deep-black boutique theme by default */
-    :root,
-    :root[data-theme="glossy-black"] {
-      --bg-page: #030303;
-      --bg-surface: #0b0b0d;
-      --bg-card-frame: #121216;
-      --bg-header: rgba(4, 4, 6, 0.88);
-      --bg-footer: #020203;
-      --ink-primary: #ffffff;
-      --ink-secondary: #b6bac2;
-      --ink-muted: #838892;
-      --accent-gold: #e2bd76;
-      --border-hairline: rgba(255, 255, 255, 0.14);
-      --border-strong: rgba(255, 255, 255, 0.28);
-      --strike-line: #6d727c;
-      --btn-solid-bg: #ffffff;
-      --btn-solid-ink: #030303;
-      --btn-ghost-bg: rgba(255, 255, 255, 0.07);
-      --btn-ghost-ink: #ffffff;
-      --gloss-sheen: linear-gradient(125deg, rgba(255, 255, 255, 0.13) 0%, rgba(255, 255, 255, 0.02) 38%, rgba(255, 255, 255, 0) 60%, rgba(255, 255, 255, 0.05) 100%);
-      --card-shadow: 0 18px 42px rgba(0, 0, 0, 0.78);
-      --rail-bg: #0c0c0f;
+    :root {
+      --bg-page: #040404;
+      --bg-surface: #0b0b0b;
+      --bg-card: #121212;
+      --bg-card-hover: #181818;
+      --bg-header: rgba(4, 4, 4, 0.88);
+      --text-main: #f7f5f0;
+      --text-muted: #b8b2a8;
+      --text-soft: #7e786e;
+      --accent: #d5b26e;
+      --accent-ink: #0a0907;
+      --border: rgba(213, 178, 110, 0.24);
+      --border-subtle: rgba(255, 255, 255, 0.1);
+      --strike: #777168;
+      --shadow: 0 22px 54px rgba(0, 0, 0, 0.65);
+      --radius-xl: 24px;
+      --radius-lg: 18px;
+      --radius-md: 12px;
+      --ease: cubic-bezier(0.22, 1, 0.36, 1);
     }
 
-    /* Crisp pure-white theme toggle */
-    :root[data-theme="pure-white"] {
+    body.light-mode {
       --bg-page: #ffffff;
       --bg-surface: #ffffff;
-      --bg-card-frame: #f4f5f7;
-      --bg-header: rgba(255, 255, 255, 0.94);
-      --bg-footer: #050506;
-      --ink-primary: #000000;
-      --ink-secondary: #393d44;
-      --ink-muted: #666b74;
-      --accent-gold: #b58835;
-      --border-hairline: rgba(0, 0, 0, 0.13);
-      --border-strong: rgba(0, 0, 0, 0.28);
-      --strike-line: #8d929b;
-      --btn-solid-bg: #000000;
-      --btn-solid-ink: #ffffff;
-      --btn-ghost-bg: #f4f5f7;
-      --btn-ghost-ink: #000000;
-      --gloss-sheen: linear-gradient(125deg, rgba(255, 255, 255, 0.5) 0%, rgba(255, 255, 255, 0) 55%);
-      --card-shadow: 0 12px 28px rgba(0, 0, 0, 0.06);
-      --rail-bg: #ffffff;
+      --bg-card: #ffffff;
+      --bg-card-hover: #fafafa;
+      --bg-header: rgba(255, 255, 255, 0.92);
+      --text-main: #111111;
+      --text-muted: #525252;
+      --text-soft: #7a7a7a;
+      --accent: #111111;
+      --accent-ink: #ffffff;
+      --border: rgba(17, 17, 17, 0.14);
+      --border-subtle: rgba(17, 17, 17, 0.08);
+      --strike: #9a9a9a;
+      --shadow: 0 18px 42px rgba(17, 17, 17, 0.07);
     }
 
     * {
@@ -67,12 +57,18 @@
     }
 
     body {
-      background-color: var(--bg-page);
-      color: var(--ink-primary);
+      background:
+        radial-gradient(circle at 50% 0%, rgba(213, 178, 110, 0.14), transparent 46%),
+        linear-gradient(180deg, #030303 0%, #090909 50%, #030303 100%);
+      color: var(--text-main);
       font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
       line-height: 1.65;
-      overflow-x: hidden;
-      transition: background-color 0.28s ease, color 0.28s ease;
+      min-height: 100vh;
+      transition: background 0.3s var(--ease), color 0.3s var(--ease);
+    }
+
+    body.light-mode {
+      background: #ffffff;
     }
 
     a {
@@ -82,1041 +78,838 @@
 
     a.clean-email {
       text-decoration: none !important;
-      color: var(--ink-primary);
+      color: var(--accent);
       font-weight: 600;
     }
 
-    .site-footer a.clean-email {
-      color: #ffffff;
-    }
-
     .container {
-      max-width: 1080px;
+      max-width: 1120px;
       margin: 0 auto;
       padding: 0 22px;
     }
 
-    /* Sticky Top Header */
-    .site-header {
+    /* Header HMNS Style */
+    header {
       position: sticky;
       top: 0;
-      z-index: 45;
+      z-index: 40;
       background: var(--bg-header);
-      backdrop-filter: blur(16px);
-      border-bottom: 1px solid var(--border-hairline);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border-subtle);
     }
 
-    .header-inner {
+    .header-bar {
+      min-height: 76px;
+      display: grid;
+      grid-template-columns: 1fr auto 1fr;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .header-left {
       display: flex;
       align-items: center;
-      justify-content: space-between;
-      height: 68px;
       gap: 10px;
     }
 
-    .header-left,
-    .header-right {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-    }
-
-    .icon-action-btn {
+    .icon-trigger {
       width: 40px;
       height: 40px;
-      border-radius: 10px;
-      border: 1px solid var(--border-hairline);
-      background: var(--bg-surface);
-      color: var(--ink-primary);
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      cursor: pointer;
-      transition: all 0.22s ease;
-      position: relative;
-    }
-
-    .icon-action-btn:hover {
-      border-color: var(--border-strong);
-      transform: translateY(-1px);
-    }
-
-    .theme-switch-btn {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      height: 36px;
-      padding: 0 12px;
-      border-radius: 999px;
-      border: 1px solid var(--border-strong);
-      background: var(--bg-surface);
-      color: var(--ink-primary);
-      font-family: inherit;
-      font-size: 11.5px;
-      font-weight: 700;
-      letter-spacing: 0.4px;
-      cursor: pointer;
-      transition: all 0.22s ease;
-    }
-
-    .theme-switch-btn:hover {
-      background: var(--btn-solid-bg);
-      color: var(--btn-solid-ink);
-    }
-
-    .theme-dot {
-      width: 10px;
-      height: 10px;
       border-radius: 50%;
-      border: 1px solid currentColor;
-      background: var(--accent-gold);
-    }
-
-    .center-wordmark {
+      border: 1px solid var(--border);
+      background: var(--bg-card);
+      color: var(--text-main);
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      padding: 4px 8px;
+      cursor: pointer;
+      transition: all 0.25s var(--ease);
     }
 
-    .overbar-brand {
+    .icon-trigger:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .brand-center {
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 3px;
+    }
+
+    .brand-overline {
+      width: 24px;
+      height: 1.5px;
+      background: var(--text-main);
+      opacity: 0.85;
+    }
+
+    .brand-wordmark {
       font-family: 'Cormorant Garamond', Georgia, serif;
-      font-size: 27px;
-      font-weight: 600;
+      font-size: 28px;
+      font-weight: 700;
       letter-spacing: 5px;
-      text-transform: uppercase;
-      position: relative;
-      display: inline-block;
-      padding-top: 5px;
       line-height: 1;
     }
 
-    .overbar-brand::before {
+    .header-right {
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      gap: 14px;
+    }
+
+    .desktop-nav {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .nav-item-btn {
+      background: none;
+      border: none;
+      color: var(--text-muted);
+      font-family: inherit;
+      font-size: 13px;
+      letter-spacing: 0.6px;
+      cursor: pointer;
+      padding: 6px 2px;
+      position: relative;
+      transition: color 0.25s var(--ease);
+    }
+
+    .nav-item-btn:hover,
+    .nav-item-btn.active {
+      color: var(--text-main);
+    }
+
+    .nav-item-btn.active::after {
       content: "";
       position: absolute;
-      top: 0;
-      left: 1px;
-      width: 16px;
+      left: 0;
+      right: 0;
+      bottom: -2px;
       height: 1.5px;
-      background: currentColor;
+      background: var(--accent);
+    }
+
+    .bag-btn {
+      position: relative;
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      border: 1px solid var(--border);
+      background: var(--bg-card);
+      color: var(--text-main);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: all 0.25s var(--ease);
+    }
+
+    .bag-btn:hover {
+      border-color: var(--accent);
     }
 
     .bag-badge {
       position: absolute;
       top: -4px;
       right: -4px;
-      min-width: 18px;
-      height: 18px;
+      min-width: 19px;
+      height: 19px;
+      padding: 0 5px;
       border-radius: 999px;
-      background: var(--btn-solid-bg);
-      color: var(--btn-solid-ink);
-      border: 1px solid var(--border-hairline);
-      font-size: 10px;
+      background: var(--accent);
+      color: var(--accent-ink);
+      font-size: 10.5px;
       font-weight: 700;
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      padding: 0 5px;
     }
 
-    /* Slide Drawer */
-    .drawer-backdrop {
-      position: fixed;
-      inset: 0;
-      background: rgba(0, 0, 0, 0.72);
-      backdrop-filter: blur(4px);
-      display: none;
-      z-index: 70;
+    /* Two-Bottle Hero Banner */
+    .hero-section {
+      padding: 36px 0 64px;
     }
 
-    .drawer-backdrop.open {
-      display: flex;
-    }
-
-    .drawer-backdrop.align-left {
-      justify-content: flex-start;
-    }
-
-    .drawer-backdrop.align-right {
-      justify-content: flex-end;
-    }
-
-    .drawer-sheet {
-      width: 100%;
-      max-width: 360px;
-      height: 100%;
-      background: var(--bg-surface);
-      color: var(--ink-primary);
-      border: 1px solid var(--border-hairline);
-      padding: 22px 20px;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      gap: 14px;
-    }
-
-    .drawer-head {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      padding-bottom: 12px;
-      border-bottom: 1px solid var(--border-hairline);
-    }
-
-    .drawer-head h3 {
-      font-family: 'Cormorant Garamond', Georgia, serif;
-      font-size: 26px;
-      font-weight: 600;
-    }
-
-    .close-circle {
-      width: 34px;
-      height: 34px;
-      border-radius: 50%;
-      border: 1px solid var(--border-hairline);
-      background: var(--bg-card-frame);
-      color: var(--ink-primary);
-      cursor: pointer;
-      font-size: 15px;
-    }
-
-    .drawer-nav-list {
-      display: flex;
-      flex-direction: column;
-      gap: 6px;
-      margin-top: 18px;
-    }
-
-    .drawer-nav-link {
-      padding: 12px 14px;
-      border-radius: 10px;
-      font-size: 14.5px;
-      font-weight: 600;
-      color: var(--ink-primary);
-      border: 1px solid transparent;
-      transition: all 0.2s ease;
-    }
-
-    .drawer-nav-link:hover {
-      background: var(--bg-card-frame);
-      border-color: var(--border-hairline);
-    }
-
-    /* Right Floating Quick-Action Rail */
-    .floating-rail {
-      position: fixed;
-      right: 12px;
-      top: 52%;
-      transform: translateY(-50%);
-      z-index: 40;
-      background: var(--rail-bg);
-      border: 1px solid var(--border-strong);
-      border-radius: 14px;
-      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.35);
-      display: flex;
-      flex-direction: column;
-      overflow: hidden;
-    }
-
-    .rail-btn {
-      width: 42px;
-      height: 44px;
-      border: none;
-      background: transparent;
-      color: var(--ink-primary);
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      cursor: pointer;
-      transition: background 0.2s ease;
-    }
-
-    .rail-btn + .rail-btn {
-      border-top: 1px solid var(--border-hairline);
-    }
-
-    .rail-btn:hover {
-      background: var(--bg-card-frame);
-    }
-
-    .rail-btn.wa-btn {
-      color: #25d366;
-    }
-
-    /* Two-Bottle Rippled Hero Banner */
     .hero-banner {
       position: relative;
-      min-height: 540px;
-      background:
-        radial-gradient(circle at 50% 44%, rgba(70, 168, 216, 0.26), transparent 56%),
-        radial-gradient(circle at 22% 76%, rgba(223, 119, 144, 0.16), transparent 46%),
-        linear-gradient(180deg, #04090e 0%, #091720 55%, #030609 100%);
-      color: #ffffff;
-      display: flex;
-      align-items: center;
-      justify-content: center;
+      border-radius: var(--radius-xl);
       overflow: hidden;
-      padding: 46px 20px 60px;
-      border-bottom: 1px solid var(--border-hairline);
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow);
+      background: #060a0d;
     }
 
-    .hero-banner::after {
-      content: "";
+    .hero-banner img {
+      width: 100%;
+      max-height: 620px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .hero-overlay {
       position: absolute;
       inset: 0;
-      background: var(--gloss-sheen);
-      pointer-events: none;
-    }
-
-    .ripple-ring {
-      position: absolute;
-      left: 50%;
-      bottom: 52px;
-      transform: translateX(-50%);
-      border-radius: 50%;
-      border: 1px solid rgba(162, 216, 240, 0.22);
-      pointer-events: none;
-    }
-
-    .ripple-1 { width: 380px; height: 78px; }
-    .ripple-2 { width: 550px; height: 112px; border-color: rgba(162, 216, 240, 0.13); }
-    .ripple-3 { width: 730px; height: 148px; border-color: rgba(162, 216, 240, 0.08); }
-
-    .hero-content {
-      position: relative;
-      z-index: 2;
-      max-width: 780px;
-      width: 100%;
+      background: linear-gradient(
+        180deg,
+        rgba(4, 6, 8, 0.12) 0%,
+        rgba(4, 6, 8, 0.32) 55%,
+        rgba(4, 6, 8, 0.88) 100%
+      );
       display: flex;
       flex-direction: column;
+      justify-content: flex-end;
       align-items: center;
       text-align: center;
+      padding: 36px 24px 44px;
       gap: 16px;
     }
 
-    .hero-brand-head .overbar-brand {
-      font-size: 38px;
-      letter-spacing: 7px;
-      color: #ffffff;
-    }
-
-    .hero-tagline {
-      font-size: 13px;
-      letter-spacing: 3.4px;
-      text-transform: uppercase;
-      color: #d6e4ec;
-      font-weight: 500;
-    }
-
-    .hero-svg-stage {
-      width: 100%;
-      max-width: 440px;
-      margin: 2px auto;
-      filter: drop-shadow(0 18px 34px rgba(0, 0, 0, 0.65));
-    }
-
-    .hero-cta-row {
+    .hero-cta-group {
       display: flex;
       flex-wrap: wrap;
-      align-items: center;
       justify-content: center;
       gap: 12px;
-      margin-top: 6px;
     }
 
-    .btn-hero-main {
-      padding: 13px 28px;
-      border-radius: 8px;
-      background: rgba(255, 255, 255, 0.16);
-      backdrop-filter: blur(8px);
-      border: 1px solid rgba(255, 255, 255, 0.34);
-      color: #ffffff;
-      font-size: 14px;
-      font-weight: 600;
-      cursor: pointer;
-      transition: all 0.22s ease;
-    }
-
-    .btn-hero-main:hover {
-      background: #ffffff;
-      color: #030303;
-    }
-
-    .btn-hero-store {
-      padding: 12px 18px;
-      border-radius: 8px;
-      background: rgba(5, 11, 16, 0.72);
-      border: 1px solid rgba(255, 255, 255, 0.24);
-      color: #eef5f9;
-      font-size: 13px;
-      font-weight: 600;
-      transition: all 0.22s ease;
-    }
-
-    .btn-hero-store:hover {
-      border-color: var(--accent-gold);
-      color: var(--accent-gold);
-    }
-
-    /* KATALOG Section with generous vertical & horizontal spacing */
-    .catalog-section {
-      padding: 84px 0 72px;
-    }
-
-    .catalog-header-bar {
-      display: flex;
-      flex-wrap: wrap;
+    .btn-primary {
+      display: inline-flex;
       align-items: center;
-      justify-content: space-between;
-      gap: 20px;
-      padding-bottom: 26px;
-      margin-bottom: 56px;
-      border-bottom: 1px solid var(--border-hairline);
+      justify-content: center;
+      padding: 13px 28px;
+      border-radius: 999px;
+      background: var(--accent);
+      color: var(--accent-ink);
+      font-weight: 700;
+      font-size: 13px;
+      letter-spacing: 0.7px;
+      border: 1px solid var(--accent);
+      cursor: pointer;
+      transition: transform 0.25s var(--ease), box-shadow 0.25s var(--ease);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 26px rgba(0, 0, 0, 0.35);
+    }
+
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 12px 22px;
+      border-radius: 999px;
+      background: rgba(10, 12, 14, 0.72);
+      color: #ffffff;
+      font-weight: 600;
+      font-size: 13px;
+      border: 1px solid rgba(255, 255, 255, 0.32);
+      backdrop-filter: blur(8px);
+      transition: all 0.25s var(--ease);
+    }
+
+    .btn-secondary:hover {
+      border-color: #ffffff;
+      background: rgba(255, 255, 255, 0.14);
+    }
+
+    /* Spacious Editorial Catalog */
+    .section-block {
+      padding: 56px 0 88px;
+    }
+
+    .catalog-header {
+      margin-bottom: 52px;
     }
 
     .catalog-heading {
       font-family: 'Cormorant Garamond', Georgia, serif;
-      font-size: clamp(36px, 4.5vw, 48px);
+      font-size: clamp(36px, 5vw, 52px);
       font-weight: 600;
       letter-spacing: 3px;
+      line-height: 1.08;
       text-transform: uppercase;
-      line-height: 1;
     }
 
-    .filter-pills {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-    }
-
-    .filter-pill {
-      padding: 8px 16px;
-      border-radius: 999px;
-      border: 1px solid var(--border-strong);
-      background: var(--bg-surface);
-      color: var(--ink-secondary);
-      font-family: inherit;
-      font-size: 12px;
-      font-weight: 600;
-      cursor: pointer;
-      transition: all 0.2s ease;
-    }
-
-    .filter-pill.active,
-    .filter-pill:hover {
-      background: var(--btn-solid-bg);
-      color: var(--btn-solid-ink);
-      border-color: var(--btn-solid-bg);
-    }
-
-    /* Editorial two-column layout with generous vertical spacing (space ke bawah) */
-    .editorial-catalog-list {
+    .editorial-grid {
       display: grid;
-      grid-template-columns: repeat(2, 1fr);
+      grid-template-columns: repeat(2, minmax(0, 1fr));
       column-gap: 44px;
-      row-gap: 64px;
+      row-gap: 72px;
     }
 
-    .editorial-item {
+    .scent-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 24px;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      transition: transform 0.3s var(--ease), border-color 0.3s var(--ease), background 0.3s var(--ease);
+    }
+
+    .scent-card:hover {
+      transform: translateY(-5px);
+      border-color: var(--accent);
+      background: var(--bg-card-hover);
+    }
+
+    .scent-photo-wrap {
       position: relative;
-      background: var(--bg-surface);
-      border: 1px solid var(--border-hairline);
-      border-radius: 20px;
-      padding: 28px 26px;
-      display: grid;
-      grid-template-columns: 168px 1fr;
-      align-items: center;
-      gap: 28px;
-      box-shadow: var(--card-shadow);
+      border-radius: var(--radius-md);
       overflow: hidden;
-      transition: transform 0.28s ease, border-color 0.28s ease;
-    }
-
-    .editorial-item::after {
-      content: "";
-      position: absolute;
-      inset: 0;
-      background: var(--gloss-sheen);
-      pointer-events: none;
-    }
-
-    .editorial-item:hover {
-      transform: translateY(-4px);
-      border-color: var(--border-strong);
-    }
-
-    .bottle-showcase-box {
-      position: relative;
-      z-index: 2;
-      background: var(--bg-card-frame);
-      border: 1px solid var(--border-hairline);
-      border-radius: 16px;
-      aspect-ratio: 1 / 1.15;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      padding: 14px 10px;
-    }
-
-    .vol-chip {
-      position: absolute;
-      top: 10px;
-      right: 10px;
+      aspect-ratio: 4 / 5;
       background: var(--bg-surface);
-      color: var(--ink-primary);
-      border: 1px solid var(--border-hairline);
-      font-size: 10px;
-      font-weight: 700;
-      letter-spacing: 0.8px;
-      padding: 3px 8px;
+      border: 1px solid var(--border-subtle);
+    }
+
+    .scent-photo-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.5s var(--ease);
+    }
+
+    .scent-card:hover .scent-photo-wrap img {
+      transform: scale(1.03);
+    }
+
+    .vol-tag {
+      position: absolute;
+      top: 14px;
+      right: 14px;
+      padding: 5px 11px;
       border-radius: 999px;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      background: rgba(10, 10, 10, 0.78);
+      color: #f7f5f0;
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      backdrop-filter: blur(6px);
     }
 
-    .scent-only-label {
-      margin-top: 8px;
-      font-size: 11.5px;
-      font-weight: 600;
-      letter-spacing: 0.6px;
-      color: var(--accent-gold);
-      text-align: center;
-    }
-
-    .editorial-details {
-      position: relative;
-      z-index: 2;
+    .scent-meta {
       display: flex;
       flex-direction: column;
-      gap: 10px;
+      gap: 6px;
     }
 
-    .editorial-title {
+    .scent-variant {
       font-family: 'Cormorant Garamond', Georgia, serif;
       font-size: 28px;
       font-weight: 600;
       line-height: 1.15;
-      color: var(--ink-primary);
     }
 
-    .editorial-notes {
-      font-size: 13.5px;
-      color: var(--ink-secondary);
-      line-height: 1.55;
+    .scent-aroma-only {
+      font-size: 14px;
+      color: var(--text-muted);
+      letter-spacing: 0.4px;
     }
 
-    .editorial-prices {
+    .scent-bottom {
+      margin-top: auto;
+      padding-top: 12px;
+      border-top: 1px solid var(--border-subtle);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .price-pair {
       display: flex;
       align-items: baseline;
       gap: 10px;
-      margin-top: 4px;
     }
 
-    .price-strike {
+    .price-old {
       font-size: 13px;
-      color: var(--strike-line);
+      color: var(--strike);
       text-decoration: line-through;
     }
 
     .price-current {
       font-size: 16px;
       font-weight: 700;
-      color: var(--ink-primary);
+      color: var(--accent);
     }
 
-    .editorial-actions {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 10px;
-      margin-top: 8px;
-    }
-
-    .btn-add-editorial {
+    .add-bag-btn {
       padding: 10px 18px;
-      border-radius: 8px;
-      border: 1px solid var(--border-strong);
-      background: var(--btn-solid-bg);
-      color: var(--btn-solid-ink);
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: transparent;
+      color: var(--text-main);
       font-family: inherit;
       font-size: 12.5px;
-      font-weight: 700;
-      cursor: pointer;
-      transition: all 0.2s ease;
-    }
-
-    .btn-add-editorial:hover {
-      opacity: 0.88;
-    }
-
-    .mini-channel-link {
-      font-size: 12px;
       font-weight: 600;
-      color: var(--ink-secondary);
-      padding: 8px 12px;
-      border-radius: 8px;
-      border: 1px solid var(--border-hairline);
-      background: var(--btn-ghost-bg);
-      transition: all 0.2s ease;
+      cursor: pointer;
+      transition: all 0.25s var(--ease);
     }
 
-    .mini-channel-link:hover {
-      color: var(--ink-primary);
-      border-color: var(--border-strong);
+    .add-bag-btn:hover {
+      background: var(--accent);
+      color: var(--accent-ink);
+      border-color: var(--accent);
     }
 
-    /* Brand & Contact Section with generous breathing space */
-    .info-section {
-      padding: 36px 0 84px;
-    }
-
-    .info-grid {
-      display: grid;
-      grid-template-columns: 1.15fr 0.85fr;
-      gap: 32px;
-    }
-
-    .info-panel {
-      position: relative;
-      background: var(--bg-surface);
-      border: 1px solid var(--border-hairline);
-      border-radius: 20px;
-      padding: 30px 26px;
-      box-shadow: var(--card-shadow);
+    /* Tentang Kami / Cerita NABL */
+    .about-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-xl);
       overflow: hidden;
+      box-shadow: var(--shadow);
+      display: grid;
+      grid-template-columns: 1.15fr 1fr;
+      align-items: stretch;
     }
 
-    .info-panel::after {
-      content: "";
-      position: absolute;
-      inset: 0;
-      background: var(--gloss-sheen);
-      pointer-events: none;
+    .about-visual img {
+      width: 100%;
+      height: 100%;
+      min-height: 360px;
+      object-fit: cover;
+      display: block;
     }
 
-    .info-panel > * {
-      position: relative;
-      z-index: 2;
-    }
-
-    .info-panel h2,
-    .info-panel h3 {
-      font-family: 'Cormorant Garamond', Georgia, serif;
-      font-size: 30px;
-      font-weight: 600;
-      line-height: 1.15;
-      margin-bottom: 12px;
-    }
-
-    .info-panel p {
-      font-size: 14px;
-      color: var(--ink-secondary);
-      margin-bottom: 12px;
-    }
-
-    .btn-row {
+    .about-content {
+      padding: 40px 34px;
       display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-      margin-top: 16px;
+      flex-direction: column;
+      justify-content: center;
+      gap: 18px;
     }
 
-    .btn-solid {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      padding: 10px 18px;
-      border-radius: 999px;
-      background: var(--btn-solid-bg);
-      color: var(--btn-solid-ink);
-      border: 1px solid var(--btn-solid-bg);
-      font-family: inherit;
-      font-size: 12.5px;
-      font-weight: 700;
-      cursor: pointer;
-      transition: all 0.2s ease;
+    .about-content h2 {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 36px;
+      line-height: 1.15;
     }
 
-    .btn-bordered {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      padding: 10px 18px;
-      border-radius: 999px;
-      background: var(--bg-card-frame);
-      color: var(--ink-primary);
-      border: 1px solid var(--border-strong);
-      font-family: inherit;
-      font-size: 12.5px;
-      font-weight: 600;
-      cursor: pointer;
-      transition: all 0.2s ease;
+    .about-content p {
+      color: var(--text-muted);
+      font-size: 14.5px;
+    }
+
+    /* Kontak & Mitra */
+    .contact-panel {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-xl);
+      padding: 36px 32px;
+      box-shadow: var(--shadow);
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 28px;
+    }
+
+    .contact-box {
+      padding: 24px;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border-subtle);
+      background: var(--bg-surface);
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .contact-box h3 {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 26px;
+    }
+
+    .contact-box p {
+      font-size: 14px;
+      color: var(--text-muted);
     }
 
     /* Footer */
-    .site-footer {
-      background: var(--bg-footer);
-      color: #ffffff;
-      border-top: 1px solid var(--border-hairline);
-      padding: 36px 0;
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 40px 0 36px;
+      margin-top: 32px;
     }
 
-    .footer-inner {
+    .footer-row {
       display: flex;
       flex-wrap: wrap;
       align-items: center;
       justify-content: space-between;
-      gap: 18px;
+      gap: 20px;
     }
 
-    .footer-meta {
+    .footer-info {
       display: flex;
       flex-direction: column;
-      gap: 5px;
-      font-size: 13px;
-      color: #b5bcc4;
-    }
-
-    .footer-meta .overbar-brand {
-      font-size: 24px;
-      letter-spacing: 4px;
-      color: #ffffff;
+      gap: 6px;
+      font-size: 13.5px;
+      color: var(--text-muted);
     }
 
     .footer-links {
       display: flex;
       align-items: center;
       flex-wrap: wrap;
-      gap: 10px;
+      gap: 12px;
     }
 
-    .footer-chip {
-      padding: 9px 15px;
+    .pill-link {
+      padding: 10px 18px;
       border-radius: 999px;
-      border: 1px solid rgba(255, 255, 255, 0.22);
-      background: rgba(255, 255, 255, 0.05);
-      color: #ffffff;
+      border: 1px solid var(--border);
+      background: var(--bg-card);
       font-size: 12.5px;
       font-weight: 600;
-      transition: all 0.2s ease;
+      transition: all 0.25s var(--ease);
     }
 
-    .footer-chip:hover {
-      border-color: var(--accent-gold);
-      color: var(--accent-gold);
+    .pill-link:hover {
+      border-color: var(--accent);
+      color: var(--accent);
     }
 
-    .footer-wa-icon {
-      width: 42px;
-      height: 42px;
+    .wa-icon-link {
+      width: 44px;
+      height: 44px;
       border-radius: 50%;
-      background: #25d366;
-      color: #ffffff;
+      border: 1px solid var(--border);
+      background: var(--bg-card);
+      color: var(--accent);
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      transition: transform 0.2s ease;
+      transition: all 0.25s var(--ease);
     }
 
-    .footer-wa-icon:hover {
+    .wa-icon-link:hover {
+      background: var(--accent);
+      color: var(--accent-ink);
+    }
+
+    /* Floating Quick Rail (HMNS style) */
+    .floating-rail {
+      position: fixed;
+      right: 16px;
+      bottom: 24px;
+      z-index: 35;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .rail-btn {
+      width: 42px;
+      height: 42px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: var(--bg-card);
+      color: var(--text-main);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      box-shadow: var(--shadow);
+      transition: transform 0.25s var(--ease), border-color 0.25s var(--ease);
+    }
+
+    .rail-btn:hover {
       transform: translateY(-2px);
+      border-color: var(--accent);
+    }
+
+    /* Slide Menu Drawer */
+    .menu-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.65);
+      backdrop-filter: blur(4px);
+      display: none;
+      z-index: 60;
+    }
+
+    .menu-backdrop.open {
+      display: flex;
+    }
+
+    .menu-sheet {
+      width: 100%;
+      max-width: 320px;
+      height: 100%;
+      background: var(--bg-surface);
+      border-right: 1px solid var(--border);
+      padding: 28px 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .menu-links {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .menu-links button {
+      text-align: left;
+      background: none;
+      border: none;
+      color: var(--text-main);
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 26px;
+      cursor: pointer;
+      padding: 4px 0;
     }
 
     /* Bag Drawer */
-    .bag-items {
+    .bag-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.68);
+      backdrop-filter: blur(4px);
+      display: none;
+      justify-content: flex-end;
+      z-index: 65;
+    }
+
+    .bag-backdrop.open {
+      display: flex;
+    }
+
+    .bag-drawer {
+      width: 100%;
+      max-width: 390px;
+      height: 100%;
+      background: var(--bg-surface);
+      border-left: 1px solid var(--border);
+      padding: 24px 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .bag-list {
       flex: 1;
       overflow-y: auto;
       display: flex;
       flex-direction: column;
-      gap: 10px;
-      padding: 4px 0;
+      gap: 12px;
+      margin-top: 16px;
     }
 
     .bag-row {
-      border: 1px solid var(--border-hairline);
-      background: var(--bg-card-frame);
-      border-radius: 10px;
-      padding: 11px 12px;
       display: flex;
       align-items: center;
       justify-content: space-between;
       gap: 10px;
+      padding: 12px;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border-subtle);
+      background: var(--bg-card);
     }
 
-    .qty-controls {
+    .qty-box {
       display: flex;
       align-items: center;
-      gap: 7px;
+      gap: 8px;
     }
 
-    .qty-btn {
+    .qty-box button {
       width: 26px;
       height: 26px;
       border-radius: 6px;
-      border: 1px solid var(--border-strong);
-      background: var(--bg-surface);
-      color: var(--ink-primary);
-      font-weight: 700;
+      border: 1px solid var(--border);
+      background: transparent;
+      color: var(--text-main);
       cursor: pointer;
+      font-weight: 700;
     }
 
-    @media (max-width: 960px) {
-      .editorial-catalog-list {
-        grid-template-columns: 1fr;
-        row-gap: 44px;
-      }
-      .info-grid {
+    @media (max-width: 860px) {
+      .about-card {
         grid-template-columns: 1fr;
       }
     }
 
-    @media (max-width: 600px) {
-      .editorial-item {
-        grid-template-columns: 1fr;
-        padding: 22px 18px;
-        gap: 18px;
-      }
-      .bottle-showcase-box {
-        max-width: 210px;
-        width: 100%;
-        margin: 0 auto;
-      }
-      .theme-label-text {
+    @media (max-width: 760px) {
+      .desktop-nav {
         display: none;
       }
-      .hero-banner {
-        min-height: 490px;
-        padding: 36px 16px 48px;
+      .editorial-grid {
+        grid-template-columns: 1fr;
+        row-gap: 52px;
       }
-      .hero-brand-head .overbar-brand {
-        font-size: 32px;
+      .hero-banner img {
+        max-height: 440px;
       }
       .floating-rail {
-        right: 8px;
-        top: auto;
+        right: 12px;
         bottom: 16px;
-        transform: none;
       }
     }
   </style>
 </head>
 <body>
-  <!-- Sticky Top Bar -->
-  <header class="site-header">
-    <div class="container header-inner">
+  <header>
+    <div class="container header-bar">
       <div class="header-left">
-        <button class="icon-action-btn" onclick="toggleDrawer('navDrawer', true)" aria-label="Buka Menu">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
-            <line x1="3" y1="6" x2="21" y2="6"></line>
+        <button class="icon-trigger" onclick="toggleMenu(true)" aria-label="Buka Menu">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="3" y1="7" x2="21" y2="7"></line>
             <line x1="3" y1="12" x2="21" y2="12"></line>
-            <line x1="3" y1="18" x2="21" y2="18"></line>
+            <line x1="3" y1="17" x2="21" y2="17"></line>
           </svg>
         </button>
 
-        <button class="theme-switch-btn" id="themeToggleBtn" onclick="toggleTheme()" aria-label="Ganti Tema Hitam Mengkilau atau Putih Bersih">
-          <span class="theme-dot"></span>
-          <span class="theme-label-text" id="themeLabel">Putih Bersih</span>
+        <button class="icon-trigger" id="themeToggle" onclick="toggleTheme()" aria-label="Ganti Tema Hitam atau Putih" title="Ganti Tema Hitam / Putih">
+          <svg id="themeIcon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
         </button>
       </div>
 
-      <a href="#top" class="center-wordmark" aria-label="NABL PARFUM">
-        <span class="overbar-brand">NABL</span>
+      <a href="#katalog" class="brand-center" onclick="showTab('katalog')">
+        <span class="brand-overline"></span>
+        <span class="brand-wordmark">NABL</span>
       </a>
 
       <div class="header-right">
-        <button class="icon-action-btn" onclick="toggleDrawer('bagDrawer', true)" aria-label="Buka Tas Belanja">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M6 7h12l1 13H5L6 7z"></path>
-            <path d="M9 7V5a3 3 0 0 1 6 0v2"></path>
+        <nav class="desktop-nav" aria-label="Navigasi">
+          <button class="nav-item-btn active" data-tab="katalog" onclick="showTab('katalog')">Katalog</button>
+          <button class="nav-item-btn" data-tab="tentang" onclick="showTab('tentang')">Tentang Kami</button>
+          <button class="nav-item-btn" data-tab="kontak" onclick="showTab('kontak')">Kontak &amp; Mitra</button>
+        </nav>
+
+        <button class="bag-btn" onclick="toggleBag(true)" aria-label="Keranjang Belanja">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <path d="M16 10a4 4 0 0 1-8 0"></path>
           </svg>
-          <span class="bag-badge" id="bagBadge">0</span>
+          <span class="bag-badge" id="bagCount">0</span>
         </button>
       </div>
     </div>
   </header>
 
-  <!-- Slide Navigation Drawer -->
-  <div class="drawer-backdrop align-left" id="navDrawer" onclick="backdropClose(event, 'navDrawer')">
-    <aside class="drawer-sheet" aria-label="Navigasi">
-      <div>
-        <div class="drawer-head">
-          <span class="overbar-brand" style="font-size: 22px;">NABL</span>
-          <button class="close-circle" onclick="toggleDrawer('navDrawer', false)" aria-label="Tutup">✕</button>
-        </div>
-        <div class="drawer-nav-list">
-          <a class="drawer-nav-link" href="#katalog" onclick="toggleDrawer('navDrawer', false)">KATALOG (50ml)</a>
-          <a class="drawer-nav-link" href="#cerita-nabl" onclick="toggleDrawer('navDrawer', false)">Cerita NABL PARFUM</a>
-          <a class="drawer-nav-link" href="#kontak-mitra" onclick="toggleDrawer('navDrawer', false)">Kontak &amp; Mitra</a>
-          <a class="drawer-nav-link" href="https://shopee.co.id" target="_blank" rel="noopener">Shopee</a>
-          <a class="drawer-nav-link" href="https://www.tiktok.com" target="_blank" rel="noopener">TikTok Shop</a>
-        </div>
-      </div>
-      <div style="font-size: 12.5px; color: var(--ink-muted);">
-        50ml • <a class="clean-email" href="mailto:Official.nablparfum@gmail.com">Official.nablparfum@gmail.com</a>
-      </div>
-    </aside>
-  </div>
-
-  <!-- Floating Quick-Action Rail -->
-  <aside class="floating-rail" aria-label="Pintasan Cepat">
-    <button class="rail-btn" onclick="copyCurrentUrl()" title="Salin Tautan" aria-label="Salin Tautan">
-      <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-        <circle cx="18" cy="5" r="3"></circle>
-        <circle cx="6" cy="12" r="3"></circle>
-        <circle cx="18" cy="19" r="3"></circle>
-        <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line>
-        <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line>
-      </svg>
-    </button>
-    <a class="rail-btn" href="#katalog" title="KATALOG" aria-label="KATALOG">
-      <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-        <path d="M9 18h6"></path>
-        <path d="M10 22h4"></path>
-        <path d="M15.09 14c.18-.98.65-1.74 1.41-2.5A4.65 4.65 0 0 0 18 8 6 6 0 0 0 6 8c0 1 .23 2.23 1.5 3.5A4.61 4.61 0 0 1 8.91 14"></path>
-      </svg>
-    </a>
-    <a class="rail-btn wa-btn" href="https://wa.me/6285600848838" target="_blank" rel="noopener" title="WhatsApp" aria-label="WhatsApp">
-      <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
-        <path d="M20.52 3.48A11.82 11.82 0 0 0 12.07 0C5.5 0 .16 5.34.16 11.91c0 2.1.55 4.15 1.6 5.96L0 24l6.29-1.65a11.88 11.88 0 0 0 5.78 1.47h.01c6.57 0 11.91-5.34 11.91-11.91 0-3.18-1.24-6.17-3.47-8.43ZM12.08 21.8a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.73.98 1-3.64-.24-.37a9.86 9.86 0 0 1-1.51-5.25c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.12 1.03 6.99 2.9a9.83 9.83 0 0 1 2.89 7c0 5.45-4.44 9.88-9.89 9.88Zm5.42-7.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.95 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.05 1.02-1.05 2.5s1.07 2.9 1.22 3.1c.15.2 2.11 3.22 5.11 4.52.71.31 1.27.49 1.7.63.72.23 1.37.2 1.89.12.58-.09 1.76-.72 2.01-1.41.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35Z"/>
-      </svg>
-    </a>
-  </aside>
-
-  <!-- Two-Bottle Rippled Hero Banner -->
-  <section id="top" class="hero-banner">
-    <div class="ripple-ring ripple-1"></div>
-    <div class="ripple-ring ripple-2"></div>
-    <div class="ripple-ring ripple-3"></div>
-
-    <div class="hero-content">
-      <div class="hero-brand-head">
-        <span class="overbar-brand">NABL</span>
-      </div>
-      <div class="hero-tagline">CRAFTED FOR YOUR EVERYDAY</div>
-
-      <div class="hero-svg-stage">
-        <svg viewBox="0 0 420 220" width="100%" height="auto" role="img" aria-label="Dua botol parfum 50ml NABL CLOE'VIA dan BLUE VOYAGE di atas riak air">
-          <defs>
-            <radialGradient id="roseBottleGrad" cx="35%" cy="25%" r="75%">
-              <stop offset="0%" stop-color="#f5a8ba" stop-opacity="0.72" />
-              <stop offset="65%" stop-color="#b44b66" stop-opacity="0.78" />
-              <stop offset="100%" stop-color="#5a1c2d" stop-opacity="0.92" />
-            </radialGradient>
-            <radialGradient id="blueBottleGrad" cx="35%" cy="25%" r="75%">
-              <stop offset="0%" stop-color="#88d3f2" stop-opacity="0.72" />
-              <stop offset="65%" stop-color="#1e79a6" stop-opacity="0.82" />
-              <stop offset="100%" stop-color="#0b354d" stop-opacity="0.94" />
-            </radialGradient>
-            <radialGradient id="woodCapGrad" cx="32%" cy="28%" r="72%">
-              <stop offset="0%" stop-color="#cf9e6e" />
-              <stop offset="60%" stop-color="#8e6238" />
-              <stop offset="100%" stop-color="#57391d" />
-            </radialGradient>
-          </defs>
-
-          <ellipse cx="210" cy="192" rx="185" ry="22" fill="none" stroke="#9fd6ec" stroke-opacity="0.16" stroke-width="1.2" />
-          <ellipse cx="210" cy="192" rx="145" ry="16" fill="none" stroke="#9fd6ec" stroke-opacity="0.26" stroke-width="1.2" />
-          <ellipse cx="132" cy="184" rx="58" ry="9" fill="none" stroke="#f5a8ba" stroke-opacity="0.32" stroke-width="1.2" />
-          <ellipse cx="288" cy="184" rx="58" ry="9" fill="none" stroke="#88d3f2" stroke-opacity="0.34" stroke-width="1.2" />
-
-          <g transform="translate(82, 24)">
-            <ellipse cx="50" cy="22" rx="26" ry="22" fill="url(#woodCapGrad)" />
-            <rect x="38" y="40" width="24" height="8" rx="2" fill="#2b2623" />
-            <rect x="6" y="48" width="88" height="114" rx="24" fill="url(#roseBottleGrad)" stroke="#f6c8d3" stroke-opacity="0.45" stroke-width="1.4" />
-            <rect x="14" y="76" width="72" height="58" rx="4" fill="#efe4d2" />
-            <text x="50" y="92" text-anchor="middle" font-family="Georgia, serif" font-size="11.5" font-weight="bold" fill="#1b1815">CLOE'VIA</text>
-            <line x1="20" y1="97" x2="80" y2="97" stroke="#1b1815" stroke-opacity="0.35" stroke-width="0.8" />
-            <text x="20" y="108" font-family="sans-serif" font-size="6.2" fill="#3a332c">50ml 1.7 FL. OZ.</text>
-            <text x="56" y="108" font-family="sans-serif" font-size="6.2" fill="#3a332c">For: Women</text>
-            <text x="50" y="124" text-anchor="middle" font-family="sans-serif" font-size="5.6" fill="#5c5247">NABL • 50ML</text>
-          </g>
-
-          <g transform="translate(238, 24)">
-            <ellipse cx="50" cy="22" rx="26" ry="22" fill="url(#woodCapGrad)" />
-            <rect x="38" y="40" width="24" height="8" rx="2" fill="#2b2623" />
-            <rect x="6" y="48" width="88" height="114" rx="24" fill="url(#blueBottleGrad)" stroke="#b3e4f7" stroke-opacity="0.45" stroke-width="1.4" />
-            <rect x="14" y="76" width="72" height="58" rx="4" fill="#efe4d2" />
-            <text x="50" y="92" text-anchor="middle" font-family="Georgia, serif" font-size="10.2" font-weight="bold" fill="#1b1815">BLUE VOYAGE</text>
-            <line x1="20" y1="97" x2="80" y2="97" stroke="#1b1815" stroke-opacity="0.35" stroke-width="0.8" />
-            <text x="20" y="108" font-family="sans-serif" font-size="6.2" fill="#3a332c">50ml 1.7 FL. OZ.</text>
-            <text x="55" y="108" font-family="sans-serif" font-size="6.2" fill="#3a332c">For: Gentleman</text>
-            <text x="50" y="124" text-anchor="middle" font-family="sans-serif" font-size="5.6" fill="#5c5247">NABL • 50ML</text>
-          </g>
-        </svg>
-      </div>
-
-      <div class="hero-cta-row">
-        <a href="#katalog" class="btn-hero-main">Temukan Wangimu</a>
-        <a href="https://shopee.co.id" target="_blank" rel="noopener" class="btn-hero-store">Shopee</a>
-        <a href="https://www.tiktok.com" target="_blank" rel="noopener" class="btn-hero-store">TikTok Shop</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- KATALOG Section with generous vertical & horizontal spacing -->
-  <section id="katalog" class="catalog-section">
-    <div class="container">
-      <div class="catalog-header-bar">
-        <h1 class="catalog-heading">KATALOG</h1>
-
-        <div class="filter-pills" role="group" aria-label="Filter Aroma">
-          <button class="filter-pill active" data-group="Semua" onclick="filterGroup('Semua')">Semua</button>
-          <button class="filter-pill" data-group="Fresh & Citrus" onclick="filterGroup('Fresh & Citrus')">Fresh &amp; Citrus</button>
-          <button class="filter-pill" data-group="Floral & Soft" onclick="filterGroup('Floral & Soft')">Floral &amp; Soft</button>
-          <button class="filter-pill" data-group="Warm & Woody" onclick="filterGroup('Warm & Woody')">Warm &amp; Woody</button>
+  <main>
+    <!-- Banner Utama Dua Botol -->
+    <section class="hero-section">
+      <div class="container">
+        <div class="hero-banner">
+          <img src="1000089352_2.jpg" alt="NABL Crafted For Your Everyday" onerror="this.style.minHeight='340px';this.style.background='#0a1216';" />
+          <div class="hero-overlay">
+            <div class="hero-cta-group">
+              <a href="#katalog" class="btn-primary" onclick="showTab('katalog')">Temukan Wangimu</a>
+              <a href="[https://shopee.co.id](https://shopee.co.id)" target="_blank" rel="noopener" class="btn-secondary">Shopee</a>
+              <a href="[https://www.tiktok.com](https://www.tiktok.com)" target="_blank" rel="noopener" class="btn-secondary">TikTok Shop</a>
+            </div>
+          </div>
         </div>
       </div>
+    </section>
 
-      <div class="editorial-catalog-list" id="catalogList"></div>
-    </div>
-  </section>
-
-  <!-- Cerita NABL & Kontak Mitra -->
-  <section id="cerita-nabl" class="info-section">
-    <div class="container info-grid">
-      <article class="info-panel">
-        <h2>Cerita NABL PARFUM</h2>
-        <p>
-          NABL PARFUM meracik koleksi 50ml dengan karakter aroma yang bersih, seimbang, dan nyaman dipakai sepanjang hari tanpa menyengat.
-        </p>
-        <p>
-          Tersedia 14 pilihan aroma untuk keseharian maupun acara khusus, lengkap dengan akses ke Shopee dan TikTok Shop.
-        </p>
-        <div class="btn-row">
-          <a href="https://shopee.co.id" target="_blank" rel="noopener" class="btn-solid">Shopee</a>
-          <a href="https://www.tiktok.com" target="_blank" rel="noopener" class="btn-bordered">TikTok Shop</a>
+    <!-- Katalog 14 Varian -->
+    <section id="katalog" class="section-block">
+      <div class="container">
+        <div class="catalog-header">
+          <h1 class="catalog-heading">KATALOG</h1>
         </div>
-      </article>
 
-      <article id="kontak-mitra" class="info-panel">
-        <h3>Kontak &amp; Mitra</h3>
-        <p>
-          Untuk informasi produk, pesanan, serta pendaftaran Join Affiliate dan Join Reseller:
-        </p>
-        <p>
-          Email: <a class="clean-email" href="mailto:Official.nablparfum@gmail.com">Official.nablparfum@gmail.com</a>
-        </p>
-        <div class="btn-row">
-          <a href="mailto:Official.nablparfum@gmail.com" class="btn-solid">Kirim Email</a>
-          <a href="https://wa.me/6285600848838" target="_blank" rel="noopener" class="btn-bordered">WhatsApp</a>
+        <div class="editorial-grid" id="catalogGrid"></div>
+      </div>
+    </section>
+
+    <!-- Tentang Kami -->
+    <section id="tentang" class="section-block" style="display: none;">
+      <div class="container">
+        <div class="about-card">
+          <div class="about-visual">
+            <img src="1000089351.jpg" alt="High Concentration Extrait NABL PARFUM" />
+          </div>
+          <div class="about-content">
+            <h2>Tentang NABL PARFUM</h2>
+            <p>
+              NABL PARFUM menghadirkan koleksi wewangian ukuran 50ml yang dikurasi dengan karakter aroma
+              jelas dan berkelas untuk menemani aktivitas sehari-hari hingga momen spesial.
+            </p>
+            <p>
+              Setiap botol dirancang dengan komposisi pekat berkarakter sehingga jejak aromanya tetap
+              terasa nyaman dan tahan lama.
+            </p>
+          </div>
         </div>
-      </article>
-    </div>
-  </section>
+      </div>
+    </section>
 
-  <!-- Footer -->
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <div class="footer-meta">
-        <span class="overbar-brand">NABL</span>
-        <span>50ml • <a class="clean-email" href="mailto:Official.nablparfum@gmail.com">Official.nablparfum@gmail.com</a></span>
-        <span id="statusMessage" style="font-size: 12px; color: var(--accent-gold);">© 2026 NABL PARFUM</span>
+    <!-- Kontak & Mitra -->
+    <section id="kontak" class="section-block" style="display: none;">
+      <div class="container">
+        <div class="contact-panel">
+          <div class="contact-box">
+            <h3>Layanan &amp; Kemitraan</h3>
+            <p>
+              Untuk informasi produk, pesanan, serta pengajuan Affiliate dan Reseller melalui email resmi:
+              <a class="clean-email" href="mailto:Official.nablparfum@gmail.com">Official.nablparfum@gmail.com</a>
+            </p>
+            <div style="margin-top: 6px;">
+              <a class="btn-primary" href="mailto:Official.nablparfum@gmail.com">Kirim Email</a>
+            </div>
+          </div>
+
+          <div class="contact-box">
+            <h3>Toko Resmi &amp; Konsultasi</h3>
+            <p>
+              Kunjungi toko resmi kami di Shopee atau TikTok Shop, maupun terhubung langsung lewat WhatsApp.
+            </p>
+            <div style="display: flex; flex-wrap: wrap; gap: 10px; margin-top: 6px;">
+              <a class="pill-link" href="[https://shopee.co.id](https://shopee.co.id)" target="_blank" rel="noopener">Shopee</a>
+              <a class="pill-link" href="[https://www.tiktok.com](https://www.tiktok.com)" target="_blank" rel="noopener">TikTok Shop</a>
+              <a class="wa-icon-link" href="[https://wa.me/6285600848838](https://wa.me/6285600848838)" target="_blank" rel="noopener" aria-label="WhatsApp" title="WhatsApp">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M20.52 3.48A11.82 11.82 0 0 0 12.07 0C5.5 0 .16 5.34.16 11.91c0 2.1.55 4.15 1.6 5.96L0 24l6.29-1.65a11.88 11.88 0 0 0 5.78 1.47h.01c6.57 0 11.91-5.34 11.91-11.91 0-3.18-1.24-6.17-3.47-8.43ZM12.08 21.8a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.73.98 1-3.64-.24-.37a9.86 9.86 0 0 1-1.51-5.25c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.12 1.03 6.99 2.9a9.83 9.83 0 0 1 2.89 7c0 5.45-4.44 9.88-9.89 9.88Zm5.42-7.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.95 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.05 1.02-1.05 2.5s1.07 2.9 1.22 3.1c.15.2 2.11 3.22 5.11 4.52.71.31 1.27.49 1.7.63.72.23 1.37.2 1.89.12.58-.09 1.76-.72 2.01-1.41.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35Z"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-row">
+      <div class="footer-info">
+        <strong style="letter-spacing: 2.5px; color: var(--text-main);">NABL PARFUM • 50ML</strong>
+        <span><a class="clean-email" href="mailto:Official.nablparfum@gmail.com">Official.nablparfum@gmail.com</a></span>
+        <span style="font-size: 12px; color: var(--text-soft);">© 2026 NABL PARFUM</span>
       </div>
 
       <div class="footer-links">
-        <a class="footer-chip" href="https://shopee.co.id" target="_blank" rel="noopener">Shopee</a>
-        <a class="footer-chip" href="https://www.tiktok.com" target="_blank" rel="noopener">TikTok Shop</a>
-        <a class="footer-wa-icon" href="https://wa.me/6285600848838" target="_blank" rel="noopener" aria-label="WhatsApp" title="WhatsApp">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+        <a class="pill-link" href="[https://shopee.co.id](https://shopee.co.id)" target="_blank" rel="noopener">Shopee</a>
+        <a class="pill-link" href="[https://www.tiktok.com](https://www.tiktok.com)" target="_blank" rel="noopener">TikTok Shop</a>
+        <a class="wa-icon-link" href="[https://wa.me/6285600848838](https://wa.me/6285600848838)" target="_blank" rel="noopener" aria-label="WhatsApp" title="WhatsApp">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
             <path d="M20.52 3.48A11.82 11.82 0 0 0 12.07 0C5.5 0 .16 5.34.16 11.91c0 2.1.55 4.15 1.6 5.96L0 24l6.29-1.65a11.88 11.88 0 0 0 5.78 1.47h.01c6.57 0 11.91-5.34 11.91-11.91 0-3.18-1.24-6.17-3.47-8.43ZM12.08 21.8a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.73.98 1-3.64-.24-.37a9.86 9.86 0 0 1-1.51-5.25c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.12 1.03 6.99 2.9a9.83 9.83 0 0 1 2.89 7c0 5.45-4.44 9.88-9.89 9.88Zm5.42-7.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.95 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.05 1.02-1.05 2.5s1.07 2.9 1.22 3.1c.15.2 2.11 3.22 5.11 4.52.71.31 1.27.49 1.7.63.72.23 1.37.2 1.89.12.58-.09 1.76-.72 2.01-1.41.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35Z"/>
           </svg>
         </a>
@@ -1124,204 +917,210 @@
     </div>
   </footer>
 
-  <!-- Shopping Bag Drawer -->
-  <div class="drawer-backdrop align-right" id="bagDrawer" onclick="backdropClose(event, 'bagDrawer')">
-    <aside class="drawer-sheet" aria-label="Tas Belanja">
+  <!-- Floating Quick Actions -->
+  <div class="floating-rail" aria-label="Pintasan">
+    <button class="rail-btn" onclick="sharePage()" aria-label="Bagikan Tautan" title="Bagikan">
+      <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <circle cx="18" cy="5" r="3"></circle>
+        <circle cx="6" cy="12" r="3"></circle>
+        <circle cx="18" cy="19" r="3"></circle>
+        <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line>
+        <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line>
+      </svg>
+    </button>
+    <a class="rail-btn" href="[https://wa.me/6285600848838](https://wa.me/6285600848838)" target="_blank" rel="noopener" aria-label="WhatsApp" title="WhatsApp">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <path d="M20.52 3.48A11.82 11.82 0 0 0 12.07 0C5.5 0 .16 5.34.16 11.91c0 2.1.55 4.15 1.6 5.96L0 24l6.29-1.65a11.88 11.88 0 0 0 5.78 1.47h.01c6.57 0 11.91-5.34 11.91-11.91 0-3.18-1.24-6.17-3.47-8.43ZM12.08 21.8a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.73.98 1-3.64-.24-.37a9.86 9.86 0 0 1-1.51-5.25c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.12 1.03 6.99 2.9a9.83 9.83 0 0 1 2.89 7c0 5.45-4.44 9.88-9.89 9.88Zm5.42-7.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.95 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.05 1.02-1.05 2.5s1.07 2.9 1.22 3.1c.15.2 2.11 3.22 5.11 4.52.71.31 1.27.49 1.7.63.72.23 1.37.2 1.89.12.58-.09 1.76-.72 2.01-1.41.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35Z"/>
+      </svg>
+    </a>
+  </div>
+
+  <!-- Slide Menu -->
+  <div class="menu-backdrop" id="menuDrawer" onclick="closeOnBackdrop(event, 'menuDrawer')">
+    <aside class="menu-sheet">
+      <div style="display: flex; align-items: center; justify-content: space-between;">
+        <span class="brand-wordmark" style="font-size: 22px;">NABL</span>
+        <button class="icon-trigger" onclick="toggleMenu(false)" aria-label="Tutup Menu">✕</button>
+      </div>
+      <div class="menu-links">
+        <button onclick="showTab('katalog'); toggleMenu(false);">Katalog</button>
+        <button onclick="showTab('tentang'); toggleMenu(false);">Tentang Kami</button>
+        <button onclick="showTab('kontak'); toggleMenu(false);">Kontak &amp; Mitra</button>
+      </div>
+    </aside>
+  </div>
+
+  <!-- Bag Drawer -->
+  <div class="bag-backdrop" id="bagDrawer" onclick="closeOnBackdrop(event, 'bagDrawer')">
+    <aside class="bag-drawer">
       <div>
-        <div class="drawer-head">
-          <h3>Tas Belanja (50ml)</h3>
-          <button class="close-circle" onclick="toggleDrawer('bagDrawer', false)" aria-label="Tutup">✕</button>
+        <div style="display: flex; align-items: center; justify-content: space-between; padding-bottom: 12px; border-bottom: 1px solid var(--border-subtle);">
+          <h3 style="font-family: 'Cormorant Garamond', Georgia, serif; font-size: 26px;">Keranjang (50ml)</h3>
+          <button class="icon-trigger" onclick="toggleBag(false)" aria-label="Tutup Keranjang">✕</button>
         </div>
-        <div class="bag-items" id="bagItems"></div>
+        <div class="bag-list" id="bagItems"></div>
       </div>
 
-      <div style="border-top: 1px solid var(--border-hairline); padding-top: 14px;">
-        <div style="display: flex; justify-content: space-between; font-weight: 700; margin-bottom: 12px;">
+      <div style="border-top: 1px solid var(--border-subtle); padding-top: 14px;">
+        <div style="display: flex; justify-content: space-between; margin-bottom: 12px; font-weight: 700;">
           <span>Total</span>
-          <span id="bagTotal">Rp 0</span>
+          <span id="bagTotal" style="color: var(--accent);">Rp 0</span>
         </div>
-        <button class="btn-solid" style="width: 100%;" onclick="checkoutWa()">Pesan via WhatsApp</button>
+        <button class="btn-primary" style="width: 100%;" onclick="orderWhatsApp()">Pesan via WhatsApp</button>
       </div>
     </aside>
   </div>
 
   <script>
-    // 14 catalog variants with scent-only labels (no repeated "Extrait") and generous vertical spacing
-    const catalog50ml = [
-      { id: 1, name: "Blue Voyage", group: "Fresh & Citrus", scentProfile: "Fresh Aquatic", desc: "Kesegaran laut dan citrus bersih yang rapi untuk harian.", strike: 95000, price: 69000, juice: "#3898c7" },
-      { id: 2, name: "Calture", group: "Fresh & Citrus", scentProfile: "Citrus Aromatic", desc: "Bergamot cerah berpadu sentuhan herbal modern.", strike: 95000, price: 69000, juice: "#c79e49" },
-      { id: 3, name: "Cloe'via", group: "Floral & Soft", scentProfile: "Soft Floral", desc: "Nuansa bunga lembut yang anggun dan menenangkan.", strike: 95000, price: 69000, juice: "#d4738b" },
-      { id: 4, name: "Sii Girl", group: "Floral & Soft", scentProfile: "Fruity Floral", desc: "Manis buah elegan dengan akhir lembut yang feminin.", strike: 95000, price: 69000, juice: "#c95b74" },
-      { id: 5, name: "Blooming", group: "Floral & Soft", scentProfile: "White Floral", desc: "Bunga putih bersih yang cerah dan mudah disukai.", strike: 95000, price: 69000, juice: "#cfc4b2" },
-      { id: 6, name: "Rebel", group: "Warm & Woody", scentProfile: "Amber Woody", desc: "Karakter kayu hangat dengan nuansa tegas dan berwibawa.", strike: 99000, price: 75000, juice: "#a8612b" },
-      { id: 7, name: "Sweet Male", group: "Warm & Woody", scentProfile: "Warm Spicy", desc: "Hangat manis berpadu nuansa maskulin yang akrab.", strike: 99000, price: 75000, juice: "#965f36" },
-      { id: 8, name: "Galatte", group: "Warm & Woody", scentProfile: "Creamy Gourmand", desc: "Lembut creamy seperti susu hangat beraroma nyaman.", strike: 99000, price: 75000, juice: "#c7ad87" },
-      { id: 9, name: "The Tea", group: "Fresh & Citrus", scentProfile: "Green Tea", desc: "Daun teh jernih yang menenangkan sepanjang hari.", strike: 95000, price: 69000, juice: "#5b9168" },
-      { id: 10, name: "May Way", group: "Floral & Soft", scentProfile: "Tuberose", desc: "Aroma bunga lembut dengan kesan manis yang rapi.", strike: 95000, price: 69000, juice: "#bd7c5d" },
-      { id: 11, name: "Romantic Wish", group: "Floral & Soft", scentProfile: "Powdery Floral", desc: "Sentuhan powdery halus yang romantis dan lembut.", strike: 95000, price: 69000, juice: "#b887a3" },
-      { id: 12, name: "Golden Noir", group: "Warm & Woody", scentProfile: "Amber Gold", desc: "Aroma amber hangat dengan nuansa malam yang pekat.", strike: 105000, price: 79000, juice: "#b58938" },
-      { id: 13, name: "Velvet Muse", group: "Floral & Soft", scentProfile: "Musky Floral", desc: "Musk lembut berpadu bunga halus yang tahan lama.", strike: 99000, price: 75000, juice: "#9e7aa8" },
-      { id: 14, name: "Royal Cedar", group: "Warm & Woody", scentProfile: "Cedarwood", desc: "Kayu cedar kering yang tenang, dewasa, dan elegan.", strike: 105000, price: 79000, juice: "#916440" }
+    const catalog = [
+      { id: 1, name: "BLOOMING", aroma: "White Floral", oldPrice: 95000, price: 69000, img: "1000089956.jpg" },
+      { id: 2, name: "VANILA LATTE", aroma: "Warm Vanilla & Spice", oldPrice: 99000, price: 75000, img: "1000089957.jpg" },
+      { id: 3, name: "ROMANTIC WISH", aroma: "Fresh Melon & Soft Floral", oldPrice: 95000, price: 69000, img: "1000089958.jpg" },
+      { id: 4, name: "SWEET PISTACHIO", aroma: "Nutty Sweet Gourmand", oldPrice: 99000, price: 75000, img: "1000089961.jpg" },
+      { id: 5, name: "GALATTE", aroma: "Caramel & Creamy Vanilla", oldPrice: 99000, price: 75000, img: "1000089960.jpg" },
+      { id: 6, name: "THE TEA", aroma: "Green Tea & Floral", oldPrice: 95000, price: 69000, img: "1000089959.jpg" },
+      { id: 7, name: "CLOE'VIA", aroma: "Rose & Soft Floral", oldPrice: 95000, price: 69000, img: "1000089962.jpg" },
+      { id: 8, name: "SCANDALOUS", aroma: "Red Berry & Peony", oldPrice: 99000, price: 75000, img: "1000089963.jpg" },
+      { id: 9, name: "CALTURE", aroma: "Fresh Lime & Citrus", oldPrice: 95000, price: 69000, img: "1000088997.jpg" },
+      { id: 10, name: "MAY WAY", aroma: "Floral & Blackcurrant", oldPrice: 95000, price: 69000, img: "1000089000.jpg" },
+      { id: 11, name: "REBEL", aroma: "Pineapple & Woody Amber", oldPrice: 99000, price: 75000, img: "1000088999.jpg" },
+      { id: 12, name: "SWEET MALE", aroma: "Cinnamon & Warm Woody", oldPrice: 99000, price: 75000, img: "1000088998.jpg" },
+      { id: 13, name: "SII GIRL", aroma: "Fruity Rose & Musk", oldPrice: 95000, price: 69000, img: "1000089001.jpg" },
+      { id: 14, name: "BLUE VOYAGE", aroma: "Fresh Aquatic", oldPrice: 95000, price: 69000, img: "1000089002.jpg" }
     ];
 
-    let selectedGroup = "Semua";
-    let bagItems = [];
+    let bag = [];
 
-    function formatRupiah(val) {
+    function formatIDR(val) {
       return "Rp " + val.toLocaleString("id-ID");
     }
 
-    function toggleTheme() {
-      const root = document.documentElement;
-      const current = root.getAttribute("data-theme");
-      const next = current === "glossy-black" ? "pure-white" : "glossy-black";
-      root.setAttribute("data-theme", next);
-      document.getElementById("themeLabel").textContent = next === "glossy-black" ? "Putih Bersih" : "Hitam Mengkilau";
-    }
-
-    function buildBottleSvg(item) {
-      return `
-        <svg viewBox="0 0 120 132" width="108" height="120" aria-hidden="true">
-          <ellipse cx="60" cy="18" rx="22" ry="16" fill="#9a6b3e" />
-          <rect x="49" y="31" width="22" height="7" rx="2" fill="#262629" />
-          <rect x="20" y="38" width="80" height="84" rx="20" fill="${item.juice}" fill-opacity="0.78" stroke="#e2bd76" stroke-opacity="0.55" stroke-width="1.3" />
-          <rect x="27" y="61" width="66" height="40" rx="4" fill="#0d0d10" fill-opacity="0.88" stroke="#e2bd76" stroke-opacity="0.5" stroke-width="0.9" />
-          <text x="60" y="77" text-anchor="middle" font-family="Georgia, serif" font-size="9.5" font-weight="bold" fill="#ffffff">${item.name}</text>
-          <text x="60" y="90" text-anchor="middle" font-family="sans-serif" font-size="6.2" letter-spacing="1.2" fill="#e2bd76">NABL • 50ML</text>
-        </svg>
-      `;
-    }
-
-    function filterGroup(group) {
-      selectedGroup = group;
-      document.querySelectorAll(".filter-pill").forEach(btn => {
-        btn.classList.toggle("active", btn.dataset.group === group);
-      });
-      renderCatalog();
-    }
-
     function renderCatalog() {
-      const container = document.getElementById("catalogList");
-      const items = selectedGroup === "Semua"
-        ? catalog50ml
-        : catalog50ml.filter(p => p.group === selectedGroup);
-
-      container.innerHTML = items.map(p => `
-        <article class="editorial-item">
-          <div class="bottle-showcase-box">
-            <span class="vol-chip">50ML</span>
-            ${buildBottleSvg(p)}
-            <span class="scent-only-label">${p.scentProfile}</span>
+      const grid = document.getElementById("catalogGrid");
+      grid.innerHTML = catalog.map(item => `
+        <article class="scent-card">
+          <div class="scent-photo-wrap">
+            <img src="${item.img}" alt="${item.name} 50ml" loading="lazy" />
+            <span class="vol-tag">50ML</span>
           </div>
-
-          <div class="editorial-details">
-            <h2 class="editorial-title">${p.name}</h2>
-            <p class="editorial-notes">${p.desc}</p>
-            <div class="editorial-prices">
-              <span class="price-strike">${formatRupiah(p.strike)}</span>
-              <span class="price-current">${formatRupiah(p.price)}</span>
+          <div class="scent-meta">
+            <h2 class="scent-variant">${item.name}</h2>
+            <p class="scent-aroma-only">${item.aroma}</p>
+          </div>
+          <div class="scent-bottom">
+            <div class="price-pair">
+              <span class="price-old">${formatIDR(item.oldPrice)}</span>
+              <span class="price-current">${formatIDR(item.price)}</span>
             </div>
-            <div class="editorial-actions">
-              <button class="btn-add-editorial" onclick="addToBag(${p.id})">+ Tambah ke Tas</button>
-              <a class="mini-channel-link" href="https://shopee.co.id" target="_blank" rel="noopener">Shopee</a>
-              <a class="mini-channel-link" href="https://www.tiktok.com" target="_blank" rel="noopener">TikTok Shop</a>
-            </div>
+            <button class="add-bag-btn" onclick="addBag(${item.id})">+ Keranjang</button>
           </div>
         </article>
       `).join("");
     }
 
-    function addToBag(id) {
-      const product = catalog50ml.find(p => p.id === id);
-      if (!product) return;
-      const existing = bagItems.find(item => item.id === id);
+    function showTab(tabId) {
+      ["katalog", "tentang", "kontak"].forEach(id => {
+        const sec = document.getElementById(id);
+        if (sec) sec.style.display = id === tabId ? "block" : "none";
+      });
+      document.querySelectorAll(".nav-item-btn").forEach(btn => {
+        btn.classList.toggle("active", btn.dataset.tab === tabId);
+      });
+    }
+
+    function toggleTheme() {
+      document.body.classList.toggle("light-mode");
+    }
+
+    function toggleMenu(open) {
+      document.getElementById("menuDrawer").classList.toggle("open", open);
+    }
+
+    function toggleBag(open) {
+      document.getElementById("bagDrawer").classList.toggle("open", open);
+    }
+
+    function closeOnBackdrop(e, id) {
+      if (e.target.id === id) {
+        document.getElementById(id).classList.remove("open");
+      }
+    }
+
+    function addBag(id) {
+      const found = catalog.find(i => i.id === id);
+      if (!found) return;
+      const existing = bag.find(b => b.id === id);
       if (existing) {
         existing.qty += 1;
       } else {
-        bagItems.push({ ...product, qty: 1 });
+        bag.push({ ...found, qty: 1 });
       }
-      renderBag();
-      toggleDrawer("bagDrawer", true);
+      syncBag();
+      toggleBag(true);
     }
 
-    function changeQty(id, delta) {
-      const target = bagItems.find(item => item.id === id);
+    function updateQty(id, delta) {
+      const target = bag.find(b => b.id === id);
       if (!target) return;
       target.qty += delta;
       if (target.qty <= 0) {
-        bagItems = bagItems.filter(item => item.id !== id);
+        bag = bag.filter(b => b.id !== id);
       }
-      renderBag();
+      syncBag();
     }
 
-    function renderBag() {
-      const badge = document.getElementById("bagBadge");
-      const list = document.getElementById("bagItems");
+    function syncBag() {
+      const countEl = document.getElementById("bagCount");
+      const listEl = document.getElementById("bagItems");
       const totalEl = document.getElementById("bagTotal");
 
-      const totalQty = bagItems.reduce((sum, i) => sum + i.qty, 0);
-      const totalAmount = bagItems.reduce((sum, i) => sum + i.price * i.qty, 0);
+      const totalQty = bag.reduce((acc, i) => acc + i.qty, 0);
+      const totalAmount = bag.reduce((acc, i) => acc + i.price * i.qty, 0);
 
-      badge.textContent = totalQty;
-      totalEl.textContent = formatRupiah(totalAmount);
+      countEl.textContent = totalQty;
+      totalEl.textContent = formatIDR(totalAmount);
 
-      if (bagItems.length === 0) {
-        list.innerHTML = `<p style="font-size: 13.5px; color: var(--ink-muted); padding: 14px 0;">Tas belanja masih kosong. Pilih varian 50ml favorit Anda.</p>`;
+      if (bag.length === 0) {
+        listEl.innerHTML = `<p style="color: var(--text-muted); font-size: 13.5px;">Keranjang masih kosong.</p>`;
         return;
       }
 
-      list.innerHTML = bagItems.map(item => `
+      listEl.innerHTML = bag.map(i => `
         <div class="bag-row">
           <div>
-            <div style="font-size: 13.5px; font-weight: 700;">${item.name} (50ml)</div>
-            <div style="font-size: 12px; color: var(--ink-secondary);">${formatRupiah(item.price * item.qty)}</div>
+            <div style="font-weight: 600; font-size: 13.5px;">${i.name} (50ml)</div>
+            <div style="color: var(--text-muted); font-size: 12.5px;">${formatIDR(i.price * i.qty)}</div>
           </div>
-          <div class="qty-controls">
-            <button class="qty-btn" onclick="changeQty(${item.id}, -1)">-</button>
-            <span style="font-size: 13px; font-weight: 700;">${item.qty}</span>
-            <button class="qty-btn" onclick="changeQty(${item.id}, 1)">+</button>
+          <div class="qty-box">
+            <button onclick="updateQty(${i.id}, -1)">-</button>
+            <span>${i.qty}</span>
+            <button onclick="updateQty(${i.id}, 1)">+</button>
           </div>
         </div>
       `).join("");
     }
 
-    function toggleDrawer(id, open) {
-      document.getElementById(id).classList.toggle("open", open);
-    }
-
-    function backdropClose(e, id) {
-      if (e.target.id === id) toggleDrawer(id, false);
-    }
-
-    function copyCurrentUrl() {
-      const msg = document.getElementById("statusMessage");
-      const helper = document.createElement("input");
-      helper.value = window.location.href;
-      document.body.appendChild(helper);
-      helper.select();
-      try {
-        document.execCommand("copy");
-        msg.textContent = "Tautan tersalin • © 2026 NABL PARFUM";
-      } catch (err) {
-        msg.textContent = "© 2026 NABL PARFUM";
-      }
-      document.body.removeChild(helper);
-    }
-
-    function checkoutWa() {
-      if (bagItems.length === 0) {
-        window.open("https://wa.me/6285600848838", "_blank", "noopener");
+    function orderWhatsApp() {
+      if (bag.length === 0) {
+        window.open("[https://wa.me/6285600848838](https://wa.me/6285600848838)", "_blank", "noopener");
         return;
       }
-      const lines = bagItems.map(i => `- ${i.name} (50ml) x${i.qty} = ${formatRupiah(i.price * i.qty)}`);
-      const total = bagItems.reduce((sum, i) => sum + i.price * i.qty, 0);
-      const text = `Halo NABL PARFUM, saya ingin memesan:\n${lines.join("\n")}\nTotal: ${formatRupiah(total)}`;
-      window.open(`https://wa.me/6285600848838?text=${encodeURIComponent(text)}`, "_blank", "noopener");
+      const lines = bag.map(i => `- ${i.name} (50ml) x${i.qty} =${formatIDR(i.price * i.qty)}`);
+      const total = bag.reduce((s, i) => s + i.price * i.qty, 0);
+      const msg = `Halo NABL PARFUM, saya ingin memesan:\n${lines.join("\n")}\nTotal: ${formatIDR(total)}`;
+      window.open(`[https://wa.me/6285600848838?text=$](https://wa.me/6285600848838?text=$){encodeURIComponent(msg)}`, "_blank", "noopener");
+    }
+
+    function sharePage() {
+      if (navigator.share) {
+        navigator.share({ title: "NABL PARFUM", url: window.location.href }).catch(() => {});
+      } else if (navigator.clipboard) {
+        navigator.clipboard.writeText(window.location.href).catch(() => {});
+      }
     }
 
     renderCatalog();
-    renderBag();
+    syncBag();
   </script>
 </body>
 </html>
-```
