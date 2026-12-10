@@ -4,17 +4,17 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="NABL Parfum — Your Scent, Your Signature. Temukan aroma khas untuk setiap momen.">
-  <meta name="theme-color" content="#f5f1e9">
+  <meta name="theme-color" content="#ffffff">
   <title>NABL PARFUM — Your Scent, Your Signature</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <header class="site-header">
     <a class="brand" href="#home" aria-label="NABL Parfum home">NABL<span>PARFUM</span></a>
-    <button class="menu-toggle" id="menuToggle" aria-label="Buka menu">☰</button>
+    <button class="menu-toggle" id="menuToggle" type="button" aria-label="Buka menu" aria-expanded="false">☰</button>
     <nav class="main-nav" id="mainNav">
       <a href="#home">Home</a>
       <a href="#collection">Collection</a>
@@ -25,73 +25,130 @@
   </header>
 
   <main>
+    <!-- HERO: Desktop 19:6, mobile 4:5 -->
     <section class="hero" id="home">
+      <picture class="hero-picture">
+        <source media="(max-width: 700px)" srcset="assets/banners/home-banner-mobile.jpg">
+        <img src="assets/banners/home-banner-desktop.jpg" alt="NABL Parfum — Your Scent, Your Signature">
+      </picture>
+      <div class="hero-shade"></div>
       <div class="hero-copy">
         <p class="eyebrow">NABL PARFUM · EST. 2026</p>
-        <h1>Your scent,<br><em>your signature.</em></h1>
+        <h1>Your scent.<br><span>Your signature.</span></h1>
         <p class="hero-description">Temukan aroma yang mencerminkan karakter dan menemani setiap momen istimewa.</p>
-        <a class="text-link" href="#collection">DISCOVER THE COLLECTION <span>↗</span></a>
+        <a class="solid-link" href="#collection">DISCOVER THE COLLECTION <span>↗</span></a>
       </div>
-      <div class="hero-image">
-        <img src="assets/banners/home-banner.jpg" alt="NABL Parfum — suasana koleksi parfum">
-      </div>
+      <a class="hero-scroll" href="#collection">SCROLL TO DISCOVER <span>↓</span></a>
     </section>
 
     <section class="intro-strip">
       <p>SCENT IS MORE THAN A FRAGRANCE — IT IS A PERSONAL SIGNATURE.</p>
     </section>
 
-    <section class="collection-section section-wrap" id="collection">
-      <div class="section-heading">
-        <div>
-          <p class="eyebrow">FIND YOUR SIGNATURE</p>
-          <h2>The Collection</h2>
-        </div>
-        <p class="section-note">Pilihan aroma dengan karakter berbeda untuk menemani cerita dan suasana harimu.</p>
-      </div>
-
-      <div class="collection-banner">
-        <img src="assets/banners/collection-banner.jpg" alt="Proses meracik parfum di meja kerja dengan botol bahan parfum">
-        <div class="collection-banner-copy">
-          <p class="eyebrow">THE ART OF PERFUMERY</p>
-          <h3>Crafted with care.<br>Worn with character.</h3>
-          <p>Setiap aroma dimulai dari perhatian pada detail.</p>
-        </div>
-      </div>
-
-      <div class="product-toolbar">
-        <p>OUR FRAGRANCES</p>
-        <span>14 SIGNATURE SCENTS</span>
-      </div>
-      <div class="product-grid" id="productGrid">
-        <p class="loading-products">Memuat koleksi parfum...</p>
+    <!-- DIVIDER BANNER 1 -->
+    <section class="visual-banner divider-banner">
+      <img src="assets/banners/divider-1.jpg" alt="NABL Parfum campaign banner one" loading="lazy">
+      <div class="visual-banner-copy">
+        <p class="eyebrow">A SCENT TO REMEMBER</p>
+        <h2>Make every moment<br>feel memorable.</h2>
       </div>
     </section>
 
+    <!-- COLLECTION -->
+    <section class="collection-section" id="collection">
+      <div class="section-wrap">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">FIND YOUR SIGNATURE</p>
+            <h2>The Collection</h2>
+          </div>
+          <p class="section-note">Pilihan aroma dengan karakter berbeda untuk menemani cerita dan suasana harimu.</p>
+        </div>
+
+        <div class="visual-banner collection-banner">
+          <img src="assets/banners/collection-banner.jpg" alt="NABL Parfum collection campaign" loading="lazy">
+          <div class="visual-banner-copy">
+            <p class="eyebrow">THE ART OF PERFUMERY</p>
+            <h2>Find the scent<br>that speaks to you.</h2>
+          </div>
+        </div>
+
+        <div class="product-toolbar">
+          <p>OUR FRAGRANCES</p>
+          <span>14 SIGNATURE SCENTS</span>
+        </div>
+        <div class="product-grid" id="productGrid">
+          <p class="loading-products">Memuat koleksi parfum...</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- DIVIDER BANNER 2 -->
+    <section class="visual-banner divider-banner">
+      <img src="assets/banners/divider-2.jpg" alt="NABL Parfum fragrance campaign" loading="lazy">
+      <div class="visual-banner-copy">
+        <p class="eyebrow">EXPRESS YOURSELF</p>
+        <h2>More than fragrance.<br>A part of you.</h2>
+      </div>
+    </section>
+
+    <!-- STORY -->
     <section class="story-section" id="story">
-      <div class="story-image">
-        <img src="assets/banners/story-banner.jpg" alt="Cerita dan inspirasi NABL Parfum">
+      <div class="visual-banner story-banner">
+        <img src="assets/banners/story-banner.jpg" alt="NABL Parfum brand story" loading="lazy">
+        <div class="visual-banner-copy">
+          <p class="eyebrow">THE STORY BEHIND NABL</p>
+          <h2>Created for your<br>own signature.</h2>
+        </div>
       </div>
       <div class="story-copy">
-        <p class="eyebrow">THE STORY BEHIND NABL</p>
+        <p class="eyebrow">OUR PHILOSOPHY</p>
         <h2>A fragrance<br>that feels like you.</h2>
         <p>NABL Parfum percaya bahwa aroma adalah bagian dari cara seseorang mengekspresikan diri. Karena itu, setiap varian menghadirkan karakter berbeda untuk menemani keseharian, aktivitas, dan momen spesialmu.</p>
         <a class="text-link" href="#contact">GET TO KNOW US <span>↗</span></a>
       </div>
     </section>
 
-    <section class="contact-section section-wrap" id="contact">
-      <p class="eyebrow">LET'S CONNECT</p>
-      <h2>Find your next<br><em>signature scent.</em></h2>
-      <p class="contact-intro">Hubungi kami untuk pemesanan, informasi produk, reseller, dan affiliate.</p>
-      <div class="contact-links">
-        <a href="https://wa.me/6285600848838" target="_blank" rel="noopener">WhatsApp <span>↗</span></a>
-        <a href="https://id.shp.ee/9VoRpxir" target="_blank" rel="noopener">Shopee <span>↗</span></a>
-        <a href="https://vt.tiktok.com/ZSGNyuX1e/?page=Mall" target="_blank" rel="noopener">TikTok Shop <span>↗</span></a>
-        <a href="https://whatsapp.com/channel/0029Vb8grlEDDmFT3YQluv47" target="_blank" rel="noopener">WhatsApp Channel <span>↗</span></a>
-        <a href="mailto:official.nablparfum@gmail.com">Email <span>↗</span></a>
+    <!-- DIVIDER BANNER 3 -->
+    <section class="visual-banner divider-banner">
+      <img src="assets/banners/divider-3.jpg" alt="NABL Parfum signature scent campaign" loading="lazy">
+      <div class="visual-banner-copy">
+        <p class="eyebrow">YOUR EVERYDAY SIGNATURE</p>
+        <h2>Wear what feels<br>uniquely yours.</h2>
       </div>
-      <p class="reseller-note">Interested in becoming a reseller or affiliate? <a href="https://wa.me/6285600848838">Let's talk.</a></p>
+    </section>
+
+    <!-- DIVIDER BANNER 4 -->
+    <section class="visual-banner divider-banner">
+      <img src="assets/banners/divider-4.jpg" alt="NABL Parfum discover your scent campaign" loading="lazy">
+      <div class="visual-banner-copy">
+        <p class="eyebrow">DISCOVER NABL</p>
+        <h2>Find a scent.<br>Leave an impression.</h2>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact-section" id="contact">
+      <div class="visual-banner contact-banner">
+        <img src="assets/banners/contact-banner.jpg" alt="Contact NABL Parfum" loading="lazy">
+        <div class="visual-banner-copy">
+          <p class="eyebrow">LET'S CONNECT</p>
+          <h2>We would love<br>to hear from you.</h2>
+        </div>
+      </div>
+      <div class="contact-content">
+        <p class="eyebrow">CONTACT NABL PARFUM</p>
+        <h2>Let's talk.</h2>
+        <p class="contact-intro">Hubungi kami untuk pemesanan, informasi produk, reseller, dan affiliate.</p>
+        <div class="contact-links">
+          <a href="https://wa.me/6285600848838" target="_blank" rel="noopener">WhatsApp <span>↗</span></a>
+          <a href="https://id.shp.ee/9VoRpxir" target="_blank" rel="noopener">Shopee <span>↗</span></a>
+          <a href="https://vt.tiktok.com/ZSGNyuX1e/?page=Mall" target="_blank" rel="noopener">TikTok Shop <span>↗</span></a>
+          <a href="https://whatsapp.com/channel/0029Vb8grlEDDmFT3YQluv47" target="_blank" rel="noopener">WhatsApp Channel <span>↗</span></a>
+          <a href="mailto:official.nablparfum@gmail.com">Email <span>↗</span></a>
+        </div>
+        <p class="reseller-note">Interested in becoming a reseller or affiliate? <a href="https://wa.me/6285600848838">Let's talk.</a></p>
+      </div>
     </section>
   </main>
 
