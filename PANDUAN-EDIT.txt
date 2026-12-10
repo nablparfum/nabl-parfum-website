@@ -1,0 +1,10 @@
+PANDUAN WEBSITE NABL PARFUM
+1. Ekstrak ZIP ini.
+2. Unggah SEMUA ISI folder hasil ekstrak ke root repository GitHub. Pastikan index.html terlihat langsung di halaman utama repository.
+3. Jangan unggah ZIP sebagai satu file.
+4. Banner Collection: assets/banners/collection-atelier.png (sudah terhubung di index.html).
+5. Foto produk sementara: assets/products/. Ganti foto dengan nama file yang sama agar otomatis tampil.
+6. Banner Home dan Our Story: assets/banners/.
+7. Aktifkan GitHub Pages: Settings > Pages > Deploy from a branch > main > /(root) > Save.
+8. Keranjang checkout WhatsApp terhubung ke 6285600848838.
+CATATAN: Ini paket website lengkap baru. Backup repository lama atau gunakan repository baru agar file template Gemini tidak tercampur.
